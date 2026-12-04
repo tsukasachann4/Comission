@@ -1,12 +1,8 @@
-<!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE html><html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Portfolio</title>
-
-<style>
+<title>comission portfolio?</title><style>
 * {
     box-sizing: border-box;
 }
@@ -14,267 +10,434 @@
 body {
     margin: 0;
     padding: 25px 12px;
+    font-family: Verdana, Arial, sans-serif;
+    font-size: 12px;
+    color: #80596c;
+    background-color: #fff0f6;
     background-image: url("Images.png");
     background-repeat: repeat;
-    background-color: #fce3ed;
-    color: #765565;
-    font-family: Verdana, sans-serif;
-    font-size: 13px;
+}
+
+a {
+    color: #d47da4;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
 }
 
 .container {
+    width: 100%;
     max-width: 850px;
     margin: auto;
     background: #fffafd;
-    border: 2px solid #e9b7cb;
-    padding: 12px;
-    box-shadow: 4px 4px 0 #e5b3c9;
+    border: 2px solid #efb8d0;
+    box-shadow: 4px 4px 0 #e9a9c7;
 }
 
-.banner {
-    width: 100%;
-    height: 180px;
-    object-fit: cover;
-    display: block;
-    border: 1px solid #e9b7cb;
+.header {
+    height: 160px;
+    background-image: url("Banner.png");
+    background-position: center;
+    background-size: cover;
+    background-color: #f8c9df;
+    border-bottom: 3px solid #efb8d0;
+}
+
+.site-title {
+    padding: 12px;
+    background: #ffe5f0;
+    border-bottom: 1px dashed #e8a8c5;
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: 24px;
+    color: #c8759a;
+    letter-spacing: 3px;
 }
 
 .profile {
     display: flex;
-    align-items: center;
     gap: 15px;
-    padding: 15px 5px;
-    border-bottom: 1px dashed #dfa9bf;
+    padding: 15px;
+    background: #fff6fa;
+    border-bottom: 2px dotted #e9b5ce;
 }
 
-.profile img {
-    width: 100px;
-    height: 100px;
+.pfp {
+    width: 105px;
+    height: 105px;
     object-fit: cover;
     border: 3px solid white;
-    outline: 1px solid #dfa9bf;
+    outline: 1px solid #e7a6c3;
+    background: #ffe5f0;
 }
 
-.profile h1 {
+.bio {
+    flex: 1;
+    padding: 10px;
+    background: white;
+    border: 1px solid #f0c6d9;
+}
+
+.bio h2 {
     margin: 0 0 8px;
+    color: #c8759a;
     font-family: Georgia, serif;
-    font-size: 25px;
-    color: #c77f9f;
-}
-
-.profile p {
-    margin: 4px 0;
-    line-height: 1.5;
 }
 
 .tabs {
     display: flex;
     flex-wrap: wrap;
     gap: 5px;
-    margin: 15px 0;
+    padding: 12px;
+    background: #ffe8f1;
+    border-bottom: 1px solid #e9b5ce;
 }
 
 .tab-button {
-    background: #f8dce8;
-    color: #875b70;
-    border: 1px solid #dfa9bf;
-    padding: 9px 12px;
-    font-family: inherit;
-    font-size: 12px;
+    padding: 9px 14px;
+    border: 1px solid #dfa0bd;
+    background: #fffafd;
+    color: #b96d91;
+    font-family: Verdana, sans-serif;
+    font-size: 11px;
     cursor: pointer;
 }
 
 .tab-button:hover,
 .tab-button.active {
-    background: #d997b2;
+    background: #eebbd1;
     color: white;
+}
+
+.content {
+    padding: 18px;
+    min-height: 350px;
 }
 
 .tab-content {
     display: none;
-    padding: 10px 5px;
-    min-height: 300px;
 }
 
 .tab-content.active {
     display: block;
 }
 
-h2 {
-    color: #c77f9f;
-    font-family: Georgia, serif;
-    border-bottom: 1px dashed #dfa9bf;
+.section-title {
+    margin: 0 0 15px;
     padding-bottom: 8px;
+    border-bottom: 1px dashed #e5a8c4;
+    color: #c8759a;
+    font-family: Georgia, serif;
+    font-size: 20px;
 }
 
-h3 {
-    color: #b77994;
+.tos {
+    padding: 15px;
+    background: white;
+    border: 1px solid #efc5d8;
+    line-height: 1.8;
 }
 
-.notice {
-    background: #fff0f5;
-    border: 1px solid #e9bfd0;
-    padding: 12px;
-    margin: 12px 0;
-    line-height: 1.7;
+.tos h3 {
+    color: #c8759a;
+    margin-bottom: 5px;
+}
+
+.tos ul {
+    padding-left: 20px;
+    margin-top: 5px;
+}
+
+.tos li {
+    margin-bottom: 4px;
 }
 
 .gallery {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-    gap: 12px;
-    margin-top: 15px;
+    grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
+    gap: 14px;
 }
 
 .art-card {
-    background: #fff1f6;
-    border: 1px solid #e8bdce;
     padding: 8px;
+    background: white;
+    border: 1px solid #eab8ce;
+    box-shadow: 2px 2px 0 #f5d5e3;
     text-align: center;
 }
 
 .art-card img {
-    width: 100%;
-    height: auto;
     display: block;
+    width: 100%;
+    height: 155px;
     object-fit: contain;
-    background: white;
+    background: #fff5fa;
+    border: 1px solid #f3d7e4;
+    cursor: zoom-in;
 }
 
 .art-card p {
     margin: 8px 0 2px;
-    color: #93667a;
+    color: #bd7897;
 }
 
-ul {
-    line-height: 1.9;
-    padding-left: 22px;
-}
+/* DRAWING APPLICATION */
 
-footer {
-    text-align: center;
-    border-top: 1px dashed #dfa9bf;
-    padding: 15px 5px 5px;
-    margin-top: 20px;
-    color: #b77994;
-    font-family: Georgia, serif;
-}
-
-/* DRAWING TOOL */
-
-.draw-area {
-    background: #fff0f5;
-    border: 1px solid #e5b5c9;
+.draw-box {
     padding: 12px;
-    margin-top: 15px;
+    background: #fff2f8;
+    border: 1px solid #eab8ce;
 }
 
-.draw-controls {
+.draw-tools {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     gap: 10px;
     margin-bottom: 12px;
+    padding: 10px;
+    background: white;
+    border: 1px solid #efc5d8;
 }
 
-.draw-controls label {
-    display: flex;
-    align-items: center;
-    gap: 5px;
+.draw-tools label {
+    color: #b96d91;
 }
 
-.draw-controls button {
-    background: #d997b2;
-    color: white;
-    border: 1px solid #c77f9f;
-    padding: 8px 12px;
+.draw-tools input[type="color"] {
+    width: 42px;
+    height: 32px;
+    border: 1px solid #eab8ce;
+    background: white;
     cursor: pointer;
-    font-family: inherit;
 }
 
-.draw-controls button:hover {
-    background: #bd7895;
+.draw-tools input[type="range"] {
+    width: 95px;
+    accent-color: #d47da4;
+}
+
+.draw-tools button,
+.draw-action {
+    padding: 8px 12px;
+    background: #fffafd;
+    color: #b96d91;
+    border: 1px solid #dfa0bd;
+    cursor: pointer;
+    font-size: 11px;
+}
+
+.draw-tools button:hover,
+.draw-action:hover,
+.draw-tools button.selected {
+    background: #eebbd1;
+    color: white;
+}
+
+.canvas-wrap {
+    width: 100%;
+    overflow: hidden;
+    background: white;
+    border: 2px solid #eab8ce;
+    line-height: 0;
 }
 
 #drawingCanvas {
     display: block;
     width: 100%;
-    height: 450px;
+    height: auto;
     background: white;
-    border: 1px solid #d9b4c4;
     cursor: crosshair;
     touch-action: none;
 }
 
+.draw-note {
+    margin-top: 10px;
+    font-size: 10px;
+    color: #bd7897;
+    line-height: 1.6;
+}
+
+.footer {
+    padding: 12px;
+    background: #ffe8f1;
+    border-top: 1px solid #e9b5ce;
+    text-align: center;
+    font-size: 10px;
+    color: #bd7897;
+}
+
+/* IMAGE VIEWER */
+
+.image-viewer {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    inset: 0;
+    background: rgba(45, 25, 36, 0.92);
+    align-items: center;
+    justify-content: center;
+    padding: 65px 15px 75px;
+}
+
+.image-viewer.active {
+    display: flex;
+}
+
+.viewer-image {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    transform-origin: center center;
+    user-select: none;
+    -webkit-user-drag: none;
+    touch-action: none;
+    cursor: grab;
+}
+
+.viewer-image:active {
+    cursor: grabbing;
+}
+
+.viewer-close {
+    position: absolute;
+    top: 12px;
+    right: 18px;
+    width: 40px;
+    height: 40px;
+    border: 1px solid #efb8d0;
+    background: #fffafd;
+    color: #b96d91;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.viewer-controls {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px;
+    background: #fffafd;
+    border: 1px solid #efb8d0;
+}
+
+.viewer-controls button {
+    padding: 9px 13px;
+    border: 1px solid #dfa0bd;
+    background: #ffe8f1;
+    color: #b96d91;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.viewer-controls button:hover {
+    background: #eebbd1;
+    color: white;
+}
+
+#zoomLevel {
+    min-width: 45px;
+    text-align: center;
+    color: #b96d91;
+}
+
 @media (max-width: 500px) {
+    .header {
+        height: 115px;
+    }
+
     .profile {
-        align-items: flex-start;
+        align-items: center;
     }
 
-    .profile img {
-        width: 75px;
-        height: 75px;
+    .pfp {
+        width: 80px;
+        height: 80px;
     }
 
-    .profile h1 {
-        font-size: 19px;
-    }
-
-    #drawingCanvas {
-        height: 350px;
+    .content {
+        padding: 12px;
     }
 }
-</style>
-</head>
+</style></head><body><div class="container"><div class="header"></div>
 
-<body>
+<div class="site-title">
+    Portfolio
+</div>
 
-<div class="container">
+<!-- PROFILE -->
 
-    <img src="Banner.png" class="banner" alt="Portfolio banner">
+<div class="profile">
 
-    <div class="profile">
-        <img src="Pfp.png" alt="Profile picture">
+    <img class="pfp" src="Pfp.png" alt="Profile picture">
 
-        <div>
-            <h1>comission portfolio</h1>
-            <p>I put my art here!</p>
-            <p>tiktok is @floweringsakuratr0</p>
-            <p>discord is sakura_05209</p>
-            <p>and my Facebook is Rika valentine!</p>
-        </div>
+    <div class="bio">
+        <h2>comission portfolio</h2>
+
+        <p>
+            I put my art here!<br>
+            tiktok is @floweringsakuratr0<br>
+            discord is sakura_05209<br>
+            and my Facebook is Rika valentine!
+        </p>
+
+        <p>
+            <a href="#">socials</a> ・
+            <a href="#">contact</a>
+        </p>
     </div>
 
-    <div class="tabs">
-        <button class="tab-button active" onclick="openTab('terms', this)">
-            terms of service
-        </button>
+</div>
 
-        <button class="tab-button" onclick="openTab('sheets', this)">
-            commission sheets
-        </button>
 
-        <button class="tab-button" onclick="openTab('requests', this)">
-            art requests
-        </button>
+<!-- NAVIGATION -->
 
-        <button class="tab-button" onclick="openTab('other', this)">
-            other art
-        </button>
+<div class="tabs">
 
-        <button class="tab-button" onclick="openTab('draw', this)">
-            draw
-        </button>
-    </div>
+    <button class="tab-button active"
+    onclick="openTab('tos', this)">
+        terms of service
+    </button>
+
+    <button class="tab-button"
+    onclick="openTab('commissions', this)">
+        commission sheets
+    </button>
+
+    <button class="tab-button"
+    onclick="openTab('requests', this)">
+        art requests
+    </button>
+
+    <button class="tab-button"
+    onclick="openTab('otherart', this)">
+        other art
+    </button>
+
+    <button class="tab-button"
+    onclick="openTab('draw', this)">
+        draw
+    </button>
+
+</div>
+
+
+<div class="content">
 
 
     <!-- TERMS OF SERVICE -->
 
-    <section id="terms" class="tab-content active">
+    <section id="tos" class="tab-content active">
 
-        <h2>Terms of Service</h2>
+        <h2 class="section-title">terms of service</h2>
 
-        <div class="notice">
+        <div class="tos">
 
             <h3>Payment</h3>
 
@@ -308,38 +471,42 @@ footer {
             </ul>
 
         </div>
+
     </section>
 
 
     <!-- COMMISSION SHEETS -->
 
-    <section id="sheets" class="tab-content">
+    <section id="commissions" class="tab-content">
 
-        <h2>Commission Sheets</h2>
+        <h2 class="section-title">
+            my commission sheets
+        </h2>
 
         <div class="gallery">
 
             <div class="art-card">
                 <img src="Commission1.png" alt="Commission sheet 1">
-                <p>Commission sheet 1</p>
+                <p>first</p>
             </div>
 
             <div class="art-card">
                 <img src="Commission2.png" alt="Commission sheet 2">
-                <p>Commission sheet 2</p>
+                <p>second</p>
             </div>
 
             <div class="art-card">
                 <img src="Commission3.png" alt="Commission sheet 3">
-                <p>Commission sheet 3</p>
+                <p>third</p>
             </div>
 
             <div class="art-card">
                 <img src="Commission4.png" alt="Commission sheet 4">
-                <p>Commission sheet 4</p>
+                <p>fourth</p>
             </div>
 
         </div>
+
     </section>
 
 
@@ -347,9 +514,9 @@ footer {
 
     <section id="requests" class="tab-content">
 
-        <h2>Art Requests</h2>
+        <h2 class="section-title">art requests</h2>
 
-        <p>Some of my requested artworks!</p>
+        <p>My art requests.</p>
 
         <div class="gallery">
 
@@ -384,18 +551,21 @@ footer {
             </div>
 
         </div>
+
     </section>
 
 
     <!-- OTHER ART -->
 
-    <section id="other" class="tab-content">
+    <section id="otherart" class="tab-content">
 
-        <h2>Other Art</h2>
+        <h2 class="section-title">other art</h2>
 
-        <p>Other drawings and artwork!</p>
+        <p>Other drawings, doodles and experiments.</p>
 
         <div class="gallery">
+
+            <!-- ADD MORE ART USING THE SAME HTML BLOCK -->
 
             <div class="art-card">
                 <img src="Otherdrawing1.png" alt="Other drawing 1">
@@ -417,61 +587,99 @@ footer {
     </section>
 
 
-    <!-- DRAWING APP -->
+    <!-- DRAWING APPLICATION -->
 
     <section id="draw" class="tab-content">
 
-        <h2>Draw</h2>
+        <h2 class="section-title">draw something</h2>
 
-        <p>A little drawing space. Draw whatever you want!</p>
+        <p>Use the drawing space below to make something.</p>
 
-        <div class="draw-area">
+        <div class="draw-box">
 
-            <div class="draw-controls">
+            <div class="draw-tools">
 
                 <label>
                     Color:
-                    <input type="color" id="brushColor" value="#000000">
+                    <input type="color" id="brushColor" value="#e88bb5">
                 </label>
 
                 <label>
                     Size:
-                    <input type="range" id="brushSize" min="1" max="50" value="5">
+                    <input type="range" id="brushSize"
+                    min="1" max="40" value="5">
                 </label>
 
-                <span id="sizeDisplay">5px</span>
+                <span id="sizeLabel">5 px</span>
 
-                <button onclick="setBrush()">Brush</button>
+                <button id="brushButton" class="selected"
+                onclick="setTool('brush')">
+                    Brush
+                </button>
 
-                <button onclick="setEraser()">Eraser</button>
+                <button id="eraserButton"
+                onclick="setTool('eraser')">
+                    Eraser
+                </button>
 
-                <button onclick="undoDrawing()">Undo</button>
+                <button onclick="undoDrawing()">
+                    Undo
+                </button>
 
-                <button onclick="clearDrawing()">Clear</button>
-
-                <button onclick="downloadDrawing()">Download PNG</button>
+                <button onclick="clearCanvas()">
+                    Clear
+                </button>
 
             </div>
 
-            <canvas id="drawingCanvas"></canvas>
+            <div class="canvas-wrap">
+                <canvas id="drawingCanvas"
+                width="900" height="550"></canvas>
+            </div>
+
+            <p class="draw-note">
+                Draw using your mouse or finger.<br>
+                Choose your color and brush size.<br>
+                Download your finished drawing as a PNG.
+            </p>
+
+            <button class="draw-action"
+            onclick="downloadDrawing()">
+                Download drawing
+            </button>
 
         </div>
 
-        <p>Your drawing is downloaded to your device. It is not automatically uploaded to this website.</p>
-
     </section>
-
-
-    <footer>
-        I'm broke so I want comissions ok?
-    </footer>
 
 </div>
 
 
-<script>
+<div class="footer">
+    I'm broke so I want comissions ok?
+</div>
 
-/* TAB SWITCHING */
+</div><!-- IMAGE VIEWER --><div class="image-viewer" id="imageViewer"><button class="viewer-close" onclick="closeViewer()" aria-label="Close">
+    &times;
+</button>
+
+<img class="viewer-image" id="viewerImage" alt="Enlarged artwork">
+
+<div class="viewer-controls">
+
+    <button onclick="zoomImage(-0.25)">−</button>
+
+    <span id="zoomLevel">100%</span>
+
+    <button onclick="zoomImage(0.25)">+</button>
+
+    <button onclick="resetZoom()">Reset</button>
+
+</div>
+
+</div><script>
+
+// TAB SWITCHING
 
 function openTab(tabName, button) {
 
@@ -487,78 +695,120 @@ function openTab(tabName, button) {
     });
 
     document.getElementById(tabName).classList.add("active");
-
     button.classList.add("active");
 
-    if (tabName === "draw") {
-        resizeCanvas();
-    }
 }
 
 
-/* DRAWING APP */
+// DRAWING APPLICATION
 
 const canvas = document.getElementById("drawingCanvas");
 const ctx = canvas.getContext("2d");
 
-const colorInput = document.getElementById("brushColor");
-const sizeInput = document.getElementById("brushSize");
-const sizeDisplay = document.getElementById("sizeDisplay");
-
 let drawing = false;
-let erasing = false;
-let lastX = 0;
-let lastY = 0;
+let currentTool = "brush";
+let undoStack = [];
 
-let history = [];
 
-function resizeCanvas() {
+// WHITE CANVAS
 
-    const oldCanvas = document.createElement("canvas");
-
-    oldCanvas.width = canvas.width;
-    oldCanvas.height = canvas.height;
-
-    oldCanvas.getContext("2d").drawImage(canvas, 0, 0);
-
-    const rect = canvas.getBoundingClientRect();
-
-    const newWidth = Math.max(1, Math.round(rect.width));
-    const newHeight = Math.max(1, Math.round(rect.height));
-
-    if (canvas.width === newWidth && canvas.height === newHeight) {
-        return;
-    }
-
-    canvas.width = newWidth;
-    canvas.height = newHeight;
-
-    ctx.drawImage(oldCanvas, 0, 0, oldCanvas.width, oldCanvas.height,
-        0, 0, canvas.width, canvas.height);
+function resetCanvas() {
+    ctx.fillStyle = "#ffffff";
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
 }
 
-function saveHistory() {
+resetCanvas();
 
-    history.push(canvas.toDataURL());
 
-    if (history.length > 30) {
-        history.shift();
+// SAVE UNDO STATE
+
+function saveState() {
+
+    undoStack.push(
+        ctx.getImageData(0, 0, canvas.width, canvas.height)
+    );
+
+    if (undoStack.length > 25) {
+        undoStack.shift();
     }
+
 }
+
+
+// UNDO
+
+function undoDrawing() {
+
+    if (undoStack.length === 0) return;
+
+    const previous = undoStack.pop();
+
+    ctx.putImageData(previous, 0, 0);
+
+}
+
+
+// CLEAR
+
+function clearCanvas() {
+
+    saveState();
+    resetCanvas();
+
+}
+
+
+// TOOL SELECTION
+
+function setTool(tool) {
+
+    currentTool = tool;
+
+    document.getElementById("brushButton")
+    .classList.toggle("selected", tool === "brush");
+
+    document.getElementById("eraserButton")
+    .classList.toggle("selected", tool === "eraser");
+
+}
+
+
+// BRUSH SIZE
+
+const brushSize = document.getElementById("brushSize");
+
+brushSize.addEventListener("input", function() {
+
+    document.getElementById("sizeLabel").textContent =
+    this.value + " px";
+
+});
+
+
+// GET CANVAS POSITION
 
 function getPosition(event) {
 
     const rect = canvas.getBoundingClientRect();
 
     return {
-        x: (event.clientX - rect.left) * (canvas.width / rect.width),
-        y: (event.clientY - rect.top) * (canvas.height / rect.height)
+        x: (event.clientX - rect.left) *
+        (canvas.width / rect.width),
+
+        y: (event.clientY - rect.top) *
+        (canvas.height / rect.height)
     };
+
 }
+
+
+// START DRAWING
 
 canvas.addEventListener("pointerdown", function(event) {
 
     event.preventDefault();
+
+    saveState();
 
     drawing = true;
 
@@ -566,19 +816,29 @@ canvas.addEventListener("pointerdown", function(event) {
 
     const pos = getPosition(event);
 
-    lastX = pos.x;
-    lastY = pos.y;
-
-    saveHistory();
-
     ctx.beginPath();
-    ctx.arc(lastX, lastY, getBrushSize() / 2, 0, Math.PI * 2);
+    ctx.moveTo(pos.x, pos.y);
 
-    ctx.fillStyle = erasing ? "#ffffff" : colorInput.value;
+    ctx.lineCap = "round";
+    ctx.lineJoin = "round";
 
-    ctx.fill();
+    if (currentTool === "eraser") {
+        ctx.strokeStyle = "#ffffff";
+    } else {
+        ctx.strokeStyle =
+        document.getElementById("brushColor").value;
+    }
+
+    ctx.lineWidth =
+    document.getElementById("brushSize").value;
+
+    ctx.lineTo(pos.x + 0.01, pos.y + 0.01);
+    ctx.stroke();
 
 });
+
+
+// DRAW
 
 canvas.addEventListener("pointermove", function(event) {
 
@@ -588,100 +848,252 @@ canvas.addEventListener("pointermove", function(event) {
 
     const pos = getPosition(event);
 
-    ctx.beginPath();
-
-    ctx.moveTo(lastX, lastY);
     ctx.lineTo(pos.x, pos.y);
-
-    ctx.lineWidth = getBrushSize();
-    ctx.lineCap = "round";
-    ctx.lineJoin = "round";
-
-    ctx.strokeStyle = erasing ? "#ffffff" : colorInput.value;
-
     ctx.stroke();
 
-    lastX = pos.x;
-    lastY = pos.y;
-
 });
 
-canvas.addEventListener("pointerup", function() {
+
+// STOP DRAWING
+
+function stopDrawing() {
+
     drawing = false;
-});
+    ctx.beginPath();
 
-canvas.addEventListener("pointercancel", function() {
-    drawing = false;
-});
-
-canvas.addEventListener("pointerleave", function() {
-    drawing = false;
-});
-
-
-function getBrushSize() {
-    return Number(sizeInput.value);
 }
 
-sizeInput.addEventListener("input", function() {
-    sizeDisplay.textContent = sizeInput.value + "px";
-});
+canvas.addEventListener("pointerup", stopDrawing);
+canvas.addEventListener("pointercancel", stopDrawing);
+canvas.addEventListener("lostpointercapture", stopDrawing);
 
 
-function setBrush() {
-    erasing = false;
-}
-
-function setEraser() {
-    erasing = true;
-}
-
-
-function undoDrawing() {
-
-    if (history.length === 0) return;
-
-    const previous = new Image();
-
-    previous.src = history.pop();
-
-    previous.onload = function() {
-        ctx.clearRect(0, 0, canvas.width, canvas.height);
-        ctx.drawImage(previous, 0, 0);
-    };
-}
-
-
-function clearDrawing() {
-
-    saveHistory();
-
-    ctx.clearRect(0, 0, canvas.width, canvas.height);
-}
-
+// DOWNLOAD DRAWING
 
 function downloadDrawing() {
 
     const link = document.createElement("a");
 
-    link.download = "my-drawing.png";
+    link.download = "MyDrawing.png";
+
     link.href = canvas.toDataURL("image/png");
 
     link.click();
+
 }
 
 
-/* INITIALIZE CANVAS */
+// IMAGE VIEWER
 
-window.addEventListener("load", function() {
-    resizeCanvas();
+const imageViewer = document.getElementById("imageViewer");
+const viewerImage = document.getElementById("viewerImage");
+const zoomLevel = document.getElementById("zoomLevel");
+
+let imageZoom = 1;
+let imageX = 0;
+let imageY = 0;
+
+let draggingImage = false;
+let dragStartX = 0;
+let dragStartY = 0;
+
+
+// OPEN IMAGE
+
+document.querySelectorAll(".gallery .art-card img").forEach(img => {
+
+    img.addEventListener("click", function() {
+
+        viewerImage.src = this.src;
+        viewerImage.alt = this.alt;
+
+        imageViewer.classList.add("active");
+
+        document.body.style.overflow = "hidden";
+
+        resetZoom();
+
+    });
+
 });
 
-window.addEventListener("resize", function() {
-    resizeCanvas();
+
+// UPDATE IMAGE POSITION AND ZOOM
+
+function updateImageTransform() {
+
+    viewerImage.style.transform =
+        `translate(${imageX}px, ${imageY}px) scale(${imageZoom})`;
+
+    zoomLevel.textContent =
+        Math.round(imageZoom * 100) + "%";
+
+}
+
+
+// ZOOM BUTTONS
+
+function zoomImage(amount) {
+
+    imageZoom = Math.min(5, Math.max(0.5, imageZoom + amount));
+
+    updateImageTransform();
+
+}
+
+
+// RESET ZOOM
+
+function resetZoom() {
+
+    imageZoom = 1;
+    imageX = 0;
+    imageY = 0;
+
+    updateImageTransform();
+
+}
+
+
+// CLOSE VIEWER
+
+function closeViewer() {
+
+    imageViewer.classList.remove("active");
+
+    viewerImage.src = "";
+
+    document.body.style.overflow = "";
+
+}
+
+
+// CLICK OUTSIDE IMAGE TO CLOSE
+
+imageViewer.addEventListener("click", function(event) {
+
+    if (event.target === imageViewer) {
+        closeViewer();
+    }
+
 });
 
-</script>
 
-</body>
+// ESCAPE KEY TO CLOSE
+
+document.addEventListener("keydown", function(event) {
+
+    if (event.key === "Escape") {
+        closeViewer();
+    }
+
+});
+
+
+// DESKTOP SCROLL TO ZOOM
+
+imageViewer.addEventListener("wheel", function(event) {
+
+    if (!imageViewer.classList.contains("active")) return;
+
+    event.preventDefault();
+
+    zoomImage(event.deltaY < 0 ? 0.15 : -0.15);
+
+}, { passive: false });
+
+
+// DRAG IMAGE
+
+viewerImage.addEventListener("pointerdown", function(event) {
+
+    if (imageZoom <= 1) return;
+
+    draggingImage = true;
+
+    dragStartX = event.clientX - imageX;
+    dragStartY = event.clientY - imageY;
+
+    viewerImage.setPointerCapture(event.pointerId);
+
+});
+
+viewerImage.addEventListener("pointermove", function(event) {
+
+    if (!draggingImage) return;
+
+    imageX = event.clientX - dragStartX;
+    imageY = event.clientY - dragStartY;
+
+    updateImageTransform();
+
+});
+
+function stopImageDrag() {
+    draggingImage = false;
+}
+
+viewerImage.addEventListener("pointerup", stopImageDrag);
+viewerImage.addEventListener("pointercancel", stopImageDrag);
+
+
+// MOBILE PINCH TO ZOOM
+
+let pinchStartDistance = 0;
+let pinchStartZoom = 1;
+
+imageViewer.addEventListener("touchstart", function(event) {
+
+    if (event.touches.length === 2) {
+
+        const dx = event.touches[0].clientX - event.touches[1].clientX;
+        const dy = event.touches[0].clientY - event.touches[1].clientY;
+
+        pinchStartDistance = Math.hypot(dx, dy);
+        pinchStartZoom = imageZoom;
+
+    }
+
+}, { passive: true });
+
+
+imageViewer.addEventListener("touchmove", function(event) {
+
+    if (event.touches.length === 2) {
+
+        event.preventDefault();
+
+        const dx = event.touches[0].clientX - event.touches[1].clientX;
+        const dy = event.touches[0].clientY - event.touches[1].clientY;
+
+        const currentDistance = Math.hypot(dx, dy);
+
+        if (pinchStartDistance > 0) {
+
+            imageZoom = Math.min(
+                5,
+                Math.max(
+                    0.5,
+                    pinchStartZoom * (currentDistance / pinchStartDistance)
+                )
+            );
+
+            updateImageTransform();
+
+        }
+
+    }
+
+}, { passive: false });
+
+
+imageViewer.addEventListener("touchend", function(event) {
+
+    if (event.touches.length < 2) {
+        pinchStartDistance = 0;
+    }
+
+});
+
+</script></body>
 </html>
