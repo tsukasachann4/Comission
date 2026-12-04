@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>comission portfolio?</title>
+
+<title>Portfolio</title>
 
 <style>
 * {
@@ -13,280 +14,214 @@
 body {
     margin: 0;
     padding: 25px 12px;
-    font-family: Verdana, Arial, sans-serif;
-    font-size: 12px;
-    color: #80596c;
-    background-color: #fff0f6;
     background-image: url("Images.png");
     background-repeat: repeat;
-}
-
-a {
-    color: #d47da4;
-    text-decoration: none;
-}
-
-a:hover {
-    text-decoration: underline;
+    background-color: #fce3ed;
+    color: #765565;
+    font-family: Verdana, sans-serif;
+    font-size: 13px;
 }
 
 .container {
-    width: 100%;
     max-width: 850px;
     margin: auto;
     background: #fffafd;
-    border: 2px solid #efb8d0;
-    box-shadow: 4px 4px 0 #e9a9c7;
-}
-
-.header {
-    height: 160px;
-    background-image: url("Banner.png");
-    background-position: center;
-    background-size: cover;
-    background-color: #f8c9df;
-    border-bottom: 3px solid #efb8d0;
-}
-
-.site-title {
+    border: 2px solid #e9b7cb;
     padding: 12px;
-    background: #ffe5f0;
-    border-bottom: 1px dashed #e8a8c5;
-    text-align: center;
-    font-family: Georgia, serif;
-    font-size: 24px;
-    color: #c8759a;
-    letter-spacing: 3px;
+    box-shadow: 4px 4px 0 #e5b3c9;
+}
+
+.banner {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+    border: 1px solid #e9b7cb;
 }
 
 .profile {
     display: flex;
+    align-items: center;
     gap: 15px;
-    padding: 15px;
-    background: #fff6fa;
-    border-bottom: 2px dotted #e9b5ce;
+    padding: 15px 5px;
+    border-bottom: 1px dashed #dfa9bf;
 }
 
-.pfp {
-    width: 105px;
-    height: 105px;
+.profile img {
+    width: 100px;
+    height: 100px;
     object-fit: cover;
     border: 3px solid white;
-    outline: 1px solid #e7a6c3;
-    background: #ffe5f0;
+    outline: 1px solid #dfa9bf;
 }
 
-.bio {
-    flex: 1;
-    padding: 10px;
-    background: white;
-    border: 1px solid #f0c6d9;
-}
-
-.bio h2 {
+.profile h1 {
     margin: 0 0 8px;
-    color: #c8759a;
     font-family: Georgia, serif;
+    font-size: 25px;
+    color: #c77f9f;
+}
+
+.profile p {
+    margin: 4px 0;
+    line-height: 1.5;
 }
 
 .tabs {
     display: flex;
     flex-wrap: wrap;
     gap: 5px;
-    padding: 12px;
-    background: #ffe8f1;
-    border-bottom: 1px solid #e9b5ce;
+    margin: 15px 0;
 }
 
 .tab-button {
-    padding: 9px 14px;
-    border: 1px solid #dfa0bd;
-    background: #fffafd;
-    color: #b96d91;
-    font-family: Verdana, sans-serif;
-    font-size: 11px;
+    background: #f8dce8;
+    color: #875b70;
+    border: 1px solid #dfa9bf;
+    padding: 9px 12px;
+    font-family: inherit;
+    font-size: 12px;
     cursor: pointer;
 }
 
 .tab-button:hover,
 .tab-button.active {
-    background: #eebbd1;
+    background: #d997b2;
     color: white;
-}
-
-.content {
-    padding: 18px;
-    min-height: 350px;
 }
 
 .tab-content {
     display: none;
+    padding: 10px 5px;
+    min-height: 300px;
 }
 
 .tab-content.active {
     display: block;
 }
 
-.section-title {
-    margin: 0 0 15px;
-    padding-bottom: 8px;
-    border-bottom: 1px dashed #e5a8c4;
-    color: #c8759a;
+h2 {
+    color: #c77f9f;
     font-family: Georgia, serif;
-    font-size: 20px;
+    border-bottom: 1px dashed #dfa9bf;
+    padding-bottom: 8px;
 }
 
-.tos {
-    padding: 15px;
-    background: white;
-    border: 1px solid #efc5d8;
-    line-height: 1.8;
+h3 {
+    color: #b77994;
 }
 
-.tos h3 {
-    color: #c8759a;
-    margin-bottom: 5px;
-}
-
-.tos ul {
-    padding-left: 20px;
-    margin-top: 5px;
-}
-
-.tos li {
-    margin-bottom: 4px;
+.notice {
+    background: #fff0f5;
+    border: 1px solid #e9bfd0;
+    padding: 12px;
+    margin: 12px 0;
+    line-height: 1.7;
 }
 
 .gallery {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
-    gap: 14px;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 12px;
+    margin-top: 15px;
 }
 
 .art-card {
+    background: #fff1f6;
+    border: 1px solid #e8bdce;
     padding: 8px;
-    background: white;
-    border: 1px solid #eab8ce;
-    box-shadow: 2px 2px 0 #f5d5e3;
     text-align: center;
 }
 
 .art-card img {
-    display: block;
     width: 100%;
-    height: 155px;
+    height: auto;
+    display: block;
     object-fit: contain;
-    background: #fff5fa;
-    border: 1px solid #f3d7e4;
+    background: white;
 }
 
 .art-card p {
     margin: 8px 0 2px;
-    color: #bd7897;
+    color: #93667a;
 }
 
-/* DRAWING APPLICATION */
+ul {
+    line-height: 1.9;
+    padding-left: 22px;
+}
 
-.draw-box {
+footer {
+    text-align: center;
+    border-top: 1px dashed #dfa9bf;
+    padding: 15px 5px 5px;
+    margin-top: 20px;
+    color: #b77994;
+    font-family: Georgia, serif;
+}
+
+/* DRAWING TOOL */
+
+.draw-area {
+    background: #fff0f5;
+    border: 1px solid #e5b5c9;
     padding: 12px;
-    background: #fff2f8;
-    border: 1px solid #eab8ce;
+    margin-top: 15px;
 }
 
-.draw-tools {
+.draw-controls {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     gap: 10px;
     margin-bottom: 12px;
-    padding: 10px;
-    background: white;
-    border: 1px solid #efc5d8;
 }
 
-.draw-tools label {
-    color: #b96d91;
+.draw-controls label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
 }
 
-.draw-tools input[type="color"] {
-    width: 42px;
-    height: 32px;
-    border: 1px solid #eab8ce;
-    background: white;
-    cursor: pointer;
-}
-
-.draw-tools input[type="range"] {
-    width: 95px;
-    accent-color: #d47da4;
-}
-
-.draw-tools button,
-.draw-action {
-    padding: 8px 12px;
-    background: #fffafd;
-    color: #b96d91;
-    border: 1px solid #dfa0bd;
-    cursor: pointer;
-    font-size: 11px;
-}
-
-.draw-tools button:hover,
-.draw-action:hover,
-.draw-tools button.selected {
-    background: #eebbd1;
+.draw-controls button {
+    background: #d997b2;
     color: white;
+    border: 1px solid #c77f9f;
+    padding: 8px 12px;
+    cursor: pointer;
+    font-family: inherit;
 }
 
-.canvas-wrap {
-    width: 100%;
-    overflow: hidden;
-    background: white;
-    border: 2px solid #eab8ce;
-    line-height: 0;
+.draw-controls button:hover {
+    background: #bd7895;
 }
 
 #drawingCanvas {
     display: block;
     width: 100%;
-    height: auto;
+    height: 450px;
     background: white;
+    border: 1px solid #d9b4c4;
     cursor: crosshair;
     touch-action: none;
 }
 
-.draw-note {
-    margin-top: 10px;
-    font-size: 10px;
-    color: #bd7897;
-    line-height: 1.6;
-}
-
-.footer {
-    padding: 12px;
-    background: #ffe8f1;
-    border-top: 1px solid #e9b5ce;
-    text-align: center;
-    font-size: 10px;
-    color: #bd7897;
-}
-
 @media (max-width: 500px) {
-    .header {
-        height: 115px;
-    }
-
     .profile {
-        align-items: center;
+        align-items: flex-start;
     }
 
-    .pfp {
-        width: 80px;
-        height: 80px;
+    .profile img {
+        width: 75px;
+        height: 75px;
     }
 
-    .content {
-        padding: 12px;
+    .profile h1 {
+        font-size: 19px;
+    }
+
+    #drawingCanvas {
+        height: 350px;
     }
 }
 </style>
@@ -296,306 +231,247 @@ a:hover {
 
 <div class="container">
 
-    <div class="header"></div>
-
-    <div class="site-title">
-        Portfolio
-    </div>
-
-    <!-- PROFILE -->
+    <img src="Banner.png" class="banner" alt="Portfolio banner">
 
     <div class="profile">
+        <img src="Pfp.png" alt="Profile picture">
 
-        <img class="pfp" src="Pfp.png" alt="Profile picture">
-
-        <div class="bio">
-            <h2>comission portfolio</h2>
-
-            <p>
-                I put my art here!<br>
-                tiktok is @floweringsakuratr0<br>
-                discord is sakura_05209<br>
-                and my Facebook is Rika valentine!
-            </p>
-
-            <p>
-                <a href="#">socials</a> ・
-                <a href="#">contact</a>
-            </p>
+        <div>
+            <h1>comission portfolio</h1>
+            <p>I put my art here!</p>
+            <p>tiktok is @floweringsakuratr0</p>
+            <p>discord is sakura_05209</p>
+            <p>and my Facebook is Rika valentine!</p>
         </div>
-
     </div>
 
-
-    <!-- NAVIGATION -->
-
     <div class="tabs">
-
-        <button class="tab-button active"
-        onclick="openTab('tos', this)">
+        <button class="tab-button active" onclick="openTab('terms', this)">
             terms of service
         </button>
 
-        <button class="tab-button"
-        onclick="openTab('commissions', this)">
+        <button class="tab-button" onclick="openTab('sheets', this)">
             commission sheets
         </button>
 
-        <button class="tab-button"
-        onclick="openTab('requests', this)">
+        <button class="tab-button" onclick="openTab('requests', this)">
             art requests
         </button>
 
-        <button class="tab-button"
-        onclick="openTab('otherart', this)">
+        <button class="tab-button" onclick="openTab('other', this)">
             other art
         </button>
 
-        <button class="tab-button"
-        onclick="openTab('draw', this)">
+        <button class="tab-button" onclick="openTab('draw', this)">
             draw
         </button>
-
     </div>
 
 
-    <div class="content">
+    <!-- TERMS OF SERVICE -->
+
+    <section id="terms" class="tab-content active">
+
+        <h2>Terms of Service</h2>
+
+        <div class="notice">
+
+            <h3>Payment</h3>
+
+            <ul>
+                <li>I only accept Robux as I do not have a cash app (I'm a minor shh).</li>
+                <li>You can pay half once the sketch is finished, and pay in full once the full artwork is done!</li>
+            </ul>
+
+            <h3>I do draw</h3>
+
+            <ul>
+                <li>Fan art</li>
+                <li>OCs</li>
+                <li>Feminine characters</li>
+                <li>Humanoids with animal accents (like a nekomimi)</li>
+                <li>Yumeships</li>
+                <li>Anything family friendly</li>
+            </ul>
+
+            <h3>I don't draw</h3>
+
+            <ul>
+                <li>Any illegal ships</li>
+                <li>Problematic media</li>
+                <li>Complicated characters</li>
+                <li>NSFW / suggestive content</li>
+                <li>Full furries (idk how to draw them)</li>
+                <li>Backgrounds</li>
+                <li>Medium / heavy gore (hard to draw)</li>
+                <li>Anything offensive</li>
+            </ul>
+
+        </div>
+    </section>
 
 
-        <!-- TERMS OF SERVICE -->
+    <!-- COMMISSION SHEETS -->
 
-        <section id="tos" class="tab-content active">
+    <section id="sheets" class="tab-content">
 
-            <h2 class="section-title">terms of service</h2>
+        <h2>Commission Sheets</h2>
 
-            <div class="tos">
+        <div class="gallery">
 
-                <h3>Payment</h3>
+            <div class="art-card">
+                <img src="Commission1.png" alt="Commission sheet 1">
+                <p>Commission sheet 1</p>
+            </div>
 
-                <ul>
-                    <li>I only accept Robux as I do not have a cash app (I'm a minor shh).</li>
-                    <li>You can pay half once the sketch is finished, and pay in full once the full artwork is done!</li>
-                </ul>
+            <div class="art-card">
+                <img src="Commission2.png" alt="Commission sheet 2">
+                <p>Commission sheet 2</p>
+            </div>
 
-                <h3>I do draw</h3>
+            <div class="art-card">
+                <img src="Commission3.png" alt="Commission sheet 3">
+                <p>Commission sheet 3</p>
+            </div>
 
-                <ul>
-                    <li>Fan art</li>
-                    <li>OCs</li>
-                    <li>Feminine characters</li>
-                    <li>Humanoids with animal accents (like a nekomimi)</li>
-                    <li>Yumeships</li>
-                    <li>Anything family friendly</li>
-                </ul>
+            <div class="art-card">
+                <img src="Commission4.png" alt="Commission sheet 4">
+                <p>Commission sheet 4</p>
+            </div>
 
-                <h3>I don't draw</h3>
+        </div>
+    </section>
 
-                <ul>
-                    <li>Any illegal ships</li>
-                    <li>Problematic media</li>
-                    <li>Complicated characters</li>
-                    <li>NSFW / suggestive content</li>
-                    <li>Full furries (idk how to draw them)</li>
-                    <li>Backgrounds</li>
-                    <li>Medium / heavy gore (hard to draw)</li>
-                    <li>Anything offensive</li>
-                </ul>
+
+    <!-- ART REQUESTS -->
+
+    <section id="requests" class="tab-content">
+
+        <h2>Art Requests</h2>
+
+        <p>Some of my requested artworks!</p>
+
+        <div class="gallery">
+
+            <div class="art-card">
+                <img src="Artwork1.png" alt="Artwork 1">
+                <p>Artwork 1</p>
+            </div>
+
+            <div class="art-card">
+                <img src="Artwork2.png" alt="Artwork 2">
+                <p>Artwork 2</p>
+            </div>
+
+            <div class="art-card">
+                <img src="Artwork3.png" alt="Artwork 3">
+                <p>Artwork 3</p>
+            </div>
+
+            <div class="art-card">
+                <img src="Artwork4.png" alt="Artwork 4">
+                <p>Artwork 4</p>
+            </div>
+
+            <div class="art-card">
+                <img src="Artwork5.png" alt="Artwork 5">
+                <p>Artwork 5</p>
+            </div>
+
+            <div class="art-card">
+                <img src="Artwork6.png" alt="Artwork 6">
+                <p>Artwork 6</p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- OTHER ART -->
+
+    <section id="other" class="tab-content">
+
+        <h2>Other Art</h2>
+
+        <p>Other drawings and artwork!</p>
+
+        <div class="gallery">
+
+            <div class="art-card">
+                <img src="Otherdrawing1.png" alt="Other drawing 1">
+                <p>Other drawing 1</p>
+            </div>
+
+            <div class="art-card">
+                <img src="Otherdrawing2.png" alt="Other drawing 2">
+                <p>Other drawing 2</p>
+            </div>
+
+            <div class="art-card">
+                <img src="Otherdrawing3.png" alt="Other drawing 3">
+                <p>Other drawing 3</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- DRAWING APP -->
+
+    <section id="draw" class="tab-content">
+
+        <h2>Draw</h2>
+
+        <p>A little drawing space. Draw whatever you want!</p>
+
+        <div class="draw-area">
+
+            <div class="draw-controls">
+
+                <label>
+                    Color:
+                    <input type="color" id="brushColor" value="#000000">
+                </label>
+
+                <label>
+                    Size:
+                    <input type="range" id="brushSize" min="1" max="50" value="5">
+                </label>
+
+                <span id="sizeDisplay">5px</span>
+
+                <button onclick="setBrush()">Brush</button>
+
+                <button onclick="setEraser()">Eraser</button>
+
+                <button onclick="undoDrawing()">Undo</button>
+
+                <button onclick="clearDrawing()">Clear</button>
+
+                <button onclick="downloadDrawing()">Download PNG</button>
 
             </div>
 
-        </section>
+            <canvas id="drawingCanvas"></canvas>
+
+        </div>
+
+        <p>Your drawing is downloaded to your device. It is not automatically uploaded to this website.</p>
+
+    </section>
 
 
-        <!-- COMMISSION SHEETS -->
-
-        <section id="commissions" class="tab-content">
-
-            <h2 class="section-title">
-                my commission sheets
-            </h2>
-
-            <div class="gallery">
-
-                <div class="art-card">
-                    <img src="Commission1.png" alt="Commission sheet 1">
-                    <p>first</p>
-                </div>
-
-                <div class="art-card">
-                    <img src="Commission2.png" alt="Commission sheet 2">
-                    <p>second</p>
-                </div>
-
-                <div class="art-card">
-                    <img src="Commission3.png" alt="Commission sheet 3">
-                    <p>third</p>
-                </div>
-
-                <div class="art-card">
-                    <img src="Commission4.png" alt="Commission sheet 4">
-                    <p>fourth</p>
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- ART REQUESTS -->
-
-        <section id="requests" class="tab-content">
-
-            <h2 class="section-title">art requests</h2>
-
-            <p>My art requests.</p>
-
-            <div class="gallery">
-
-                <div class="art-card">
-                    <img src="Artwork1.png" alt="Artwork 1">
-                    <p>Artwork 1</p>
-                </div>
-
-                <div class="art-card">
-                    <img src="Artwork2.png" alt="Artwork 2">
-                    <p>Artwork 2</p>
-                </div>
-
-                <div class="art-card">
-                    <img src="Artwork3.png" alt="Artwork 3">
-                    <p>Artwork 3</p>
-                </div>
-
-                <div class="art-card">
-                    <img src="Artwork4.png" alt="Artwork 4">
-                    <p>Artwork 4</p>
-                </div>
-
-                <div class="art-card">
-                    <img src="Artwork5.png" alt="Artwork 5">
-                    <p>Artwork 5</p>
-                </div>
-
-                <div class="art-card">
-                    <img src="Artwork6.png" alt="Artwork 6">
-                    <p>Artwork 6</p>
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- OTHER ART -->
-
-        <section id="otherart" class="tab-content">
-
-            <h2 class="section-title">other art</h2>
-
-            <p>Other drawings, doodles and experiments.</p>
-
-            <div class="gallery">
-
-                <!-- ADD MORE ART USING THE SAME HTML BLOCK -->
-
-                <div class="art-card">
-                    <img src="OtherDrawing1.png" alt="Other drawing 1">
-                    <p>Other drawing 1</p>
-                </div>
-
-                <div class="art-card">
-                    <img src="OtherDrawing2.png" alt="Other drawing 2">
-                    <p>Other drawing 2</p>
-                </div>
-
-                <div class="art-card">
-                    <img src="OtherDrawing3.png" alt="Other drawing 3">
-                    <p>Other drawing 3</p>
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- DRAWING APPLICATION -->
-
-        <section id="draw" class="tab-content">
-
-            <h2 class="section-title">draw something</h2>
-
-            <p>Use the drawing space below to make something.</p>
-
-            <div class="draw-box">
-
-                <div class="draw-tools">
-
-                    <label>
-                        Color:
-                        <input type="color" id="brushColor" value="#e88bb5">
-                    </label>
-
-                    <label>
-                        Size:
-                        <input type="range" id="brushSize"
-                        min="1" max="40" value="5">
-                    </label>
-
-                    <span id="sizeLabel">5 px</span>
-
-                    <button id="brushButton" class="selected"
-                    onclick="setTool('brush')">
-                        Brush
-                    </button>
-
-                    <button id="eraserButton"
-                    onclick="setTool('eraser')">
-                        Eraser
-                    </button>
-
-                    <button onclick="undoDrawing()">
-                        Undo
-                    </button>
-
-                    <button onclick="clearCanvas()">
-                        Clear
-                    </button>
-
-                </div>
-
-                <div class="canvas-wrap">
-                    <canvas id="drawingCanvas"
-                    width="900" height="550"></canvas>
-                </div>
-
-                <p class="draw-note">
-                    Draw using your mouse or finger.<br>
-                    Choose your color and brush size.<br>
-                    Download your finished drawing as a PNG.
-                </p>
-
-                <button class="draw-action"
-                onclick="downloadDrawing()">
-                    Download drawing
-                </button>
-
-            </div>
-
-        </section>
-
-    </div>
-
-
-    <div class="footer">
+    <footer>
         I'm broke so I want comissions ok?
-    </div>
+    </footer>
 
 </div>
 
 
 <script>
 
-// TAB SWITCHING
+/* TAB SWITCHING */
 
 function openTab(tabName, button) {
 
@@ -611,120 +487,78 @@ function openTab(tabName, button) {
     });
 
     document.getElementById(tabName).classList.add("active");
+
     button.classList.add("active");
 
+    if (tabName === "draw") {
+        resizeCanvas();
+    }
 }
 
 
-// DRAWING APPLICATION
+/* DRAWING APP */
 
 const canvas = document.getElementById("drawingCanvas");
 const ctx = canvas.getContext("2d");
 
+const colorInput = document.getElementById("brushColor");
+const sizeInput = document.getElementById("brushSize");
+const sizeDisplay = document.getElementById("sizeDisplay");
+
 let drawing = false;
-let currentTool = "brush";
-let undoStack = [];
+let erasing = false;
+let lastX = 0;
+let lastY = 0;
 
+let history = [];
 
-// WHITE CANVAS
+function resizeCanvas() {
 
-function resetCanvas() {
-    ctx.fillStyle = "#ffffff";
-    ctx.fillRect(0, 0, canvas.width, canvas.height);
-}
+    const oldCanvas = document.createElement("canvas");
 
-resetCanvas();
+    oldCanvas.width = canvas.width;
+    oldCanvas.height = canvas.height;
 
+    oldCanvas.getContext("2d").drawImage(canvas, 0, 0);
 
-// SAVE UNDO STATE
+    const rect = canvas.getBoundingClientRect();
 
-function saveState() {
+    const newWidth = Math.max(1, Math.round(rect.width));
+    const newHeight = Math.max(1, Math.round(rect.height));
 
-    undoStack.push(
-        ctx.getImageData(0, 0, canvas.width, canvas.height)
-    );
-
-    if (undoStack.length > 25) {
-        undoStack.shift();
+    if (canvas.width === newWidth && canvas.height === newHeight) {
+        return;
     }
 
+    canvas.width = newWidth;
+    canvas.height = newHeight;
+
+    ctx.drawImage(oldCanvas, 0, 0, oldCanvas.width, oldCanvas.height,
+        0, 0, canvas.width, canvas.height);
 }
 
+function saveHistory() {
 
-// UNDO
+    history.push(canvas.toDataURL());
 
-function undoDrawing() {
-
-    if (undoStack.length === 0) return;
-
-    const previous = undoStack.pop();
-
-    ctx.putImageData(previous, 0, 0);
-
+    if (history.length > 30) {
+        history.shift();
+    }
 }
-
-
-// CLEAR
-
-function clearCanvas() {
-
-    saveState();
-    resetCanvas();
-
-}
-
-
-// TOOL SELECTION
-
-function setTool(tool) {
-
-    currentTool = tool;
-
-    document.getElementById("brushButton")
-    .classList.toggle("selected", tool === "brush");
-
-    document.getElementById("eraserButton")
-    .classList.toggle("selected", tool === "eraser");
-
-}
-
-
-// BRUSH SIZE
-
-const brushSize = document.getElementById("brushSize");
-
-brushSize.addEventListener("input", function() {
-
-    document.getElementById("sizeLabel").textContent =
-    this.value + " px";
-
-});
-
-
-// GET CANVAS POSITION
 
 function getPosition(event) {
 
     const rect = canvas.getBoundingClientRect();
 
     return {
-        x: (event.clientX - rect.left) *
-        (canvas.width / rect.width),
-
-        y: (event.clientY - rect.top) *
-        (canvas.height / rect.height)
+        x: (event.clientX - rect.left) * (canvas.width / rect.width),
+        y: (event.clientY - rect.top) * (canvas.height / rect.height)
     };
-
 }
-
-
-// START DRAWING
 
 canvas.addEventListener("pointerdown", function(event) {
 
     event.preventDefault();
-
-    saveState();
 
     drawing = true;
 
@@ -732,29 +566,19 @@ canvas.addEventListener("pointerdown", function(event) {
 
     const pos = getPosition(event);
 
+    lastX = pos.x;
+    lastY = pos.y;
+
+    saveHistory();
+
     ctx.beginPath();
-    ctx.moveTo(pos.x, pos.y);
+    ctx.arc(lastX, lastY, getBrushSize() / 2, 0, Math.PI * 2);
 
-    ctx.lineCap = "round";
-    ctx.lineJoin = "round";
+    ctx.fillStyle = erasing ? "#ffffff" : colorInput.value;
 
-    if (currentTool === "eraser") {
-        ctx.strokeStyle = "#ffffff";
-    } else {
-        ctx.strokeStyle =
-        document.getElementById("brushColor").value;
-    }
-
-    ctx.lineWidth =
-    document.getElementById("brushSize").value;
-
-    ctx.lineTo(pos.x + 0.01, pos.y + 0.01);
-    ctx.stroke();
+    ctx.fill();
 
 });
-
-
-// DRAW
 
 canvas.addEventListener("pointermove", function(event) {
 
@@ -764,39 +588,98 @@ canvas.addEventListener("pointermove", function(event) {
 
     const pos = getPosition(event);
 
+    ctx.beginPath();
+
+    ctx.moveTo(lastX, lastY);
     ctx.lineTo(pos.x, pos.y);
+
+    ctx.lineWidth = getBrushSize();
+    ctx.lineCap = "round";
+    ctx.lineJoin = "round";
+
+    ctx.strokeStyle = erasing ? "#ffffff" : colorInput.value;
+
     ctx.stroke();
+
+    lastX = pos.x;
+    lastY = pos.y;
 
 });
 
-
-// STOP DRAWING
-
-function stopDrawing() {
-
+canvas.addEventListener("pointerup", function() {
     drawing = false;
-    ctx.beginPath();
+});
 
+canvas.addEventListener("pointercancel", function() {
+    drawing = false;
+});
+
+canvas.addEventListener("pointerleave", function() {
+    drawing = false;
+});
+
+
+function getBrushSize() {
+    return Number(sizeInput.value);
 }
 
-canvas.addEventListener("pointerup", stopDrawing);
-canvas.addEventListener("pointercancel", stopDrawing);
-canvas.addEventListener("lostpointercapture", stopDrawing);
+sizeInput.addEventListener("input", function() {
+    sizeDisplay.textContent = sizeInput.value + "px";
+});
 
 
-// DOWNLOAD DRAWING
+function setBrush() {
+    erasing = false;
+}
+
+function setEraser() {
+    erasing = true;
+}
+
+
+function undoDrawing() {
+
+    if (history.length === 0) return;
+
+    const previous = new Image();
+
+    previous.src = history.pop();
+
+    previous.onload = function() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        ctx.drawImage(previous, 0, 0);
+    };
+}
+
+
+function clearDrawing() {
+
+    saveHistory();
+
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+}
+
 
 function downloadDrawing() {
 
     const link = document.createElement("a");
 
-    link.download = "MyDrawing.png";
-
+    link.download = "my-drawing.png";
     link.href = canvas.toDataURL("image/png");
 
     link.click();
-
 }
+
+
+/* INITIALIZE CANVAS */
+
+window.addEventListener("load", function() {
+    resizeCanvas();
+});
+
+window.addEventListener("resize", function() {
+    resizeCanvas();
+});
 
 </script>
 
