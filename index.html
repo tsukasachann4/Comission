@@ -185,6 +185,83 @@ a:hover {
     color: #bd7897;
 }
 
+/* DRAWING APPLICATION */
+
+.draw-box {
+    padding: 12px;
+    background: #fff2f8;
+    border: 1px solid #eab8ce;
+}
+
+.draw-tools {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+    padding: 10px;
+    background: white;
+    border: 1px solid #efc5d8;
+}
+
+.draw-tools label {
+    color: #b96d91;
+}
+
+.draw-tools input[type="color"] {
+    width: 42px;
+    height: 32px;
+    border: 1px solid #eab8ce;
+    background: white;
+    cursor: pointer;
+}
+
+.draw-tools input[type="range"] {
+    width: 95px;
+    accent-color: #d47da4;
+}
+
+.draw-tools button,
+.draw-action {
+    padding: 8px 12px;
+    background: #fffafd;
+    color: #b96d91;
+    border: 1px solid #dfa0bd;
+    cursor: pointer;
+    font-size: 11px;
+}
+
+.draw-tools button:hover,
+.draw-action:hover,
+.draw-tools button.selected {
+    background: #eebbd1;
+    color: white;
+}
+
+.canvas-wrap {
+    width: 100%;
+    overflow: hidden;
+    background: white;
+    border: 2px solid #eab8ce;
+    line-height: 0;
+}
+
+#drawingCanvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: white;
+    cursor: crosshair;
+    touch-action: none;
+}
+
+.draw-note {
+    margin-top: 10px;
+    font-size: 10px;
+    color: #bd7897;
+    line-height: 1.6;
+}
+
 .footer {
     padding: 12px;
     background: #ffe8f1;
@@ -226,6 +303,7 @@ a:hover {
     </div>
 
     <!-- PROFILE -->
+
     <div class="profile">
 
         <img class="pfp" src="Pfp.png" alt="Profile picture">
@@ -248,7 +326,9 @@ a:hover {
 
     </div>
 
-    <!-- NAVIGATION TABS -->
+
+    <!-- NAVIGATION -->
+
     <div class="tabs">
 
         <button class="tab-button active"
@@ -266,24 +346,39 @@ a:hover {
             art requests
         </button>
 
+        <button class="tab-button"
+        onclick="openTab('otherart', this)">
+            other art
+        </button>
+
+        <button class="tab-button"
+        onclick="openTab('draw', this)">
+            draw
+        </button>
+
     </div>
+
 
     <div class="content">
 
+
         <!-- TERMS OF SERVICE -->
+
         <section id="tos" class="tab-content active">
 
             <h2 class="section-title">terms of service</h2>
 
             <div class="tos">
 
-                <h3>♡ Payment</h3>
+                <h3>Payment</h3>
+
                 <ul>
                     <li>I only accept Robux as I do not have a cash app (I'm a minor shh).</li>
                     <li>You can pay half once the sketch is finished, and pay in full once the full artwork is done!</li>
                 </ul>
 
-                <h3>♡ I do draw</h3>
+                <h3>I do draw</h3>
+
                 <ul>
                     <li>Fan art</li>
                     <li>OCs</li>
@@ -293,7 +388,8 @@ a:hover {
                     <li>Anything family friendly</li>
                 </ul>
 
-                <h3>♡ I don't draw</h3>
+                <h3>I don't draw</h3>
+
                 <ul>
                     <li>Any illegal ships</li>
                     <li>Problematic media</li>
@@ -311,32 +407,33 @@ a:hover {
 
 
         <!-- COMMISSION SHEETS -->
+
         <section id="commissions" class="tab-content">
 
             <h2 class="section-title">
-                ოվ թҽαk cօოíssíօղ sհҽҽԵsᨶ႒ᩚ
+                my commission sheets
             </h2>
 
             <div class="gallery">
 
                 <div class="art-card">
                     <img src="Commission1.png" alt="Commission sheet 1">
-                    <p>բíɾsվ</p>
+                    <p>first</p>
                 </div>
 
                 <div class="art-card">
                     <img src="Commission2.png" alt="Commission sheet 2">
-                    <p>sҽcօղժ</p>
+                    <p>second</p>
                 </div>
 
                 <div class="art-card">
                     <img src="Commission3.png" alt="Commission sheet 3">
-                    <p>Եհíɾժ</p>
+                    <p>third</p>
                 </div>
 
                 <div class="art-card">
                     <img src="Commission4.png" alt="Commission sheet 4">
-                    <p>բօմɾԵհ</p>
+                    <p>fourth</p>
                 </div>
 
             </div>
@@ -345,19 +442,149 @@ a:hover {
 
 
         <!-- ART REQUESTS -->
+
         <section id="requests" class="tab-content">
 
-            <h2 class="section-title">
-                αɾԵ ɾҽզմҽsԵs ꒰ঌᰔᩚ໒꒱
-            </h2>
+            <h2 class="section-title">art requests</h2>
 
-            <p>ოվ αɾԵ ɾҽզմҽsԵs</p>
+            <p>My art requests.</p>
 
-            <div class="gallery" id="requestGallery"></div>
+            <div class="gallery">
+
+                <div class="art-card">
+                    <img src="Artwork1.png" alt="Artwork 1">
+                    <p>Artwork 1</p>
+                </div>
+
+                <div class="art-card">
+                    <img src="Artwork2.png" alt="Artwork 2">
+                    <p>Artwork 2</p>
+                </div>
+
+                <div class="art-card">
+                    <img src="Artwork3.png" alt="Artwork 3">
+                    <p>Artwork 3</p>
+                </div>
+
+                <div class="art-card">
+                    <img src="Artwork4.png" alt="Artwork 4">
+                    <p>Artwork 4</p>
+                </div>
+
+                <div class="art-card">
+                    <img src="Artwork5.png" alt="Artwork 5">
+                    <p>Artwork 5</p>
+                </div>
+
+                <div class="art-card">
+                    <img src="Artwork6.png" alt="Artwork 6">
+                    <p>Artwork 6</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- OTHER ART -->
+
+        <section id="otherart" class="tab-content">
+
+            <h2 class="section-title">other art</h2>
+
+            <p>Other drawings, doodles and experiments.</p>
+
+            <div class="gallery">
+
+                <!-- ADD MORE ART USING THE SAME HTML BLOCK -->
+
+                <div class="art-card">
+                    <img src="OtherDrawing1.png" alt="Other drawing 1">
+                    <p>Other drawing 1</p>
+                </div>
+
+                <div class="art-card">
+                    <img src="OtherDrawing2.png" alt="Other drawing 2">
+                    <p>Other drawing 2</p>
+                </div>
+
+                <div class="art-card">
+                    <img src="OtherDrawing3.png" alt="Other drawing 3">
+                    <p>Other drawing 3</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- DRAWING APPLICATION -->
+
+        <section id="draw" class="tab-content">
+
+            <h2 class="section-title">draw something</h2>
+
+            <p>Use the drawing space below to make something.</p>
+
+            <div class="draw-box">
+
+                <div class="draw-tools">
+
+                    <label>
+                        Color:
+                        <input type="color" id="brushColor" value="#e88bb5">
+                    </label>
+
+                    <label>
+                        Size:
+                        <input type="range" id="brushSize"
+                        min="1" max="40" value="5">
+                    </label>
+
+                    <span id="sizeLabel">5 px</span>
+
+                    <button id="brushButton" class="selected"
+                    onclick="setTool('brush')">
+                        Brush
+                    </button>
+
+                    <button id="eraserButton"
+                    onclick="setTool('eraser')">
+                        Eraser
+                    </button>
+
+                    <button onclick="undoDrawing()">
+                        Undo
+                    </button>
+
+                    <button onclick="clearCanvas()">
+                        Clear
+                    </button>
+
+                </div>
+
+                <div class="canvas-wrap">
+                    <canvas id="drawingCanvas"
+                    width="900" height="550"></canvas>
+                </div>
+
+                <p class="draw-note">
+                    Draw using your mouse or finger.<br>
+                    Choose your color and brush size.<br>
+                    Download your finished drawing as a PNG.
+                </p>
+
+                <button class="draw-action"
+                onclick="downloadDrawing()">
+                    Download drawing
+                </button>
+
+            </div>
 
         </section>
 
     </div>
+
 
     <div class="footer">
         I'm broke so I want comissions ok?
@@ -385,57 +612,191 @@ function openTab(tabName, button) {
 
     document.getElementById(tabName).classList.add("active");
     button.classList.add("active");
+
 }
 
 
-// ART REQUEST COMMANDS
-// Add more commands using this format:
-// Make-pic-FILENAME-artreq
-//
-// Example:
-// Make-pic-Cute_Cat-artreq
-// Image required: Cute_Cat.png
+// DRAWING APPLICATION
 
-const artRequestCommands = [
+const canvas = document.getElementById("drawingCanvas");
+const ctx = canvas.getContext("2d");
 
-    "Make-pic-Artwork1-artreq",
-    "Make-pic-Artwork2-artreq",
-    "Make-pic-Artwork3-artreq",
-    "Make-pic-Artwork4-artreq",
-    "Make-pic-Artwork5-artreq",
-    "Make-pic-Artwork6-artreq"
-
-];
+let drawing = false;
+let currentTool = "brush";
+let undoStack = [];
 
 
-// GENERATE ART REQUEST CARDS
+// WHITE CANVAS
 
-const gallery = document.getElementById("requestGallery");
+function resetCanvas() {
+    ctx.fillStyle = "#ffffff";
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+}
 
-artRequestCommands.forEach(command => {
+resetCanvas();
 
-    const match = command.match(/^Make-pic-(.+)-artreq$/);
 
-    if (!match) return;
+// SAVE UNDO STATE
 
-    const filename = match[1];
+function saveState() {
 
-    const card = document.createElement("div");
-    card.className = "art-card";
+    undoStack.push(
+        ctx.getImageData(0, 0, canvas.width, canvas.height)
+    );
 
-    const img = document.createElement("img");
-    img.src = filename + ".png";
-    img.alt = filename;
+    if (undoStack.length > 25) {
+        undoStack.shift();
+    }
 
-    const caption = document.createElement("p");
-    caption.textContent = filename.replaceAll("_", " ");
+}
 
-    card.appendChild(img);
-    card.appendChild(caption);
 
-    gallery.appendChild(card);
+// UNDO
+
+function undoDrawing() {
+
+    if (undoStack.length === 0) return;
+
+    const previous = undoStack.pop();
+
+    ctx.putImageData(previous, 0, 0);
+
+}
+
+
+// CLEAR
+
+function clearCanvas() {
+
+    saveState();
+    resetCanvas();
+
+}
+
+
+// TOOL SELECTION
+
+function setTool(tool) {
+
+    currentTool = tool;
+
+    document.getElementById("brushButton")
+    .classList.toggle("selected", tool === "brush");
+
+    document.getElementById("eraserButton")
+    .classList.toggle("selected", tool === "eraser");
+
+}
+
+
+// BRUSH SIZE
+
+const brushSize = document.getElementById("brushSize");
+
+brushSize.addEventListener("input", function() {
+
+    document.getElementById("sizeLabel").textContent =
+    this.value + " px";
 
 });
+
+
+// GET CANVAS POSITION
+
+function getPosition(event) {
+
+    const rect = canvas.getBoundingClientRect();
+
+    return {
+        x: (event.clientX - rect.left) *
+        (canvas.width / rect.width),
+
+        y: (event.clientY - rect.top) *
+        (canvas.height / rect.height)
+    };
+
+}
+
+
+// START DRAWING
+
+canvas.addEventListener("pointerdown", function(event) {
+
+    event.preventDefault();
+
+    saveState();
+
+    drawing = true;
+
+    canvas.setPointerCapture(event.pointerId);
+
+    const pos = getPosition(event);
+
+    ctx.beginPath();
+    ctx.moveTo(pos.x, pos.y);
+
+    ctx.lineCap = "round";
+    ctx.lineJoin = "round";
+
+    if (currentTool === "eraser") {
+        ctx.strokeStyle = "#ffffff";
+    } else {
+        ctx.strokeStyle =
+        document.getElementById("brushColor").value;
+    }
+
+    ctx.lineWidth =
+    document.getElementById("brushSize").value;
+
+    ctx.lineTo(pos.x + 0.01, pos.y + 0.01);
+    ctx.stroke();
+
+});
+
+
+// DRAW
+
+canvas.addEventListener("pointermove", function(event) {
+
+    if (!drawing) return;
+
+    event.preventDefault();
+
+    const pos = getPosition(event);
+
+    ctx.lineTo(pos.x, pos.y);
+    ctx.stroke();
+
+});
+
+
+// STOP DRAWING
+
+function stopDrawing() {
+
+    drawing = false;
+    ctx.beginPath();
+
+}
+
+canvas.addEventListener("pointerup", stopDrawing);
+canvas.addEventListener("pointercancel", stopDrawing);
+canvas.addEventListener("lostpointercapture", stopDrawing);
+
+
+// DOWNLOAD DRAWING
+
+function downloadDrawing() {
+
+    const link = document.createElement("a");
+
+    link.download = "MyDrawing.png";
+
+    link.href = canvas.toDataURL("image/png");
+
+    link.click();
+
+}
 
 </script>
 
