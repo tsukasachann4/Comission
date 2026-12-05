@@ -1,8 +1,16 @@
-<!DOCTYPE html><html lang="en">
+<!DOCTYPE html>
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>comission portfolio?</title><style>
+
+<title>comission portfolio?</title>
+
+<!-- WEBSITE ICON / FAVICON -->
+<link rel="icon" type="image/png" href="Pfp.png">
+<link rel="apple-touch-icon" href="Pfp.png">
+
+<style>
 * {
     box-sizing: border-box;
 }
@@ -365,10 +373,15 @@ a:hover {
         padding: 12px;
     }
 }
-</style></head><body><div class="container"><div class="header"></div>
+</style>
+</head>
 
-<img src="Pfp.png" alt="Logo" class="site-logo">
-    
+<body>
+
+<div class="container">
+
+<div class="header"></div>
+
 <div class="site-title">
     Portfolio
 </div>
@@ -396,7 +409,6 @@ a:hover {
     </div>
 
 </div>
-
 
 <!-- NAVIGATION -->
 
@@ -429,9 +441,7 @@ a:hover {
 
 </div>
 
-
 <div class="content">
-
 
     <!-- TERMS OF SERVICE -->
 
@@ -476,14 +486,11 @@ a:hover {
 
     </section>
 
-
     <!-- COMMISSION SHEETS -->
 
     <section id="commissions" class="tab-content">
 
-        <h2 class="section-title">
-            my commission sheets
-        </h2>
+        <h2 class="section-title">my commission sheets</h2>
 
         <div class="gallery">
 
@@ -510,7 +517,6 @@ a:hover {
         </div>
 
     </section>
-
 
     <!-- ART REQUESTS -->
 
@@ -552,15 +558,16 @@ a:hover {
                 <p>art request 6ᨶ႒ᩚ</p>
             </div>
 
+            <!-- ADD MORE ART REQUESTS -->
+
             <div class="art-card">
-    <img src="EXAMPLE.png" alt="Artwork7.png">
-    <p>art request 7ᨶ႒ᩚ</p>
+                <img src="EXAMPLE.png" alt="EXAMPLE">
+                <p>EXAMPLE</p>
             </div>
 
         </div>
 
     </section>
-
 
     <!-- OTHER ART -->
 
@@ -571,8 +578,6 @@ a:hover {
         <p>Other drawings, doodles and experiments.</p>
 
         <div class="gallery">
-
-            <!-- ADD MORE ART USING THE SAME HTML BLOCK -->
 
             <div class="art-card">
                 <img src="Otherdrawing1.png" alt="Other drawing 1">
@@ -589,10 +594,16 @@ a:hover {
                 <p>Other drawing 3</p>
             </div>
 
+            <!-- ADD MORE OTHER ART -->
+
+            <div class="art-card">
+                <img src="EXAMPLE.png" alt="EXAMPLE">
+                <p>EXAMPLE</p>
+            </div>
+
         </div>
 
     </section>
-
 
     <!-- DRAWING APPLICATION -->
 
@@ -629,13 +640,9 @@ a:hover {
                     Eraser
                 </button>
 
-                <button onclick="undoDrawing()">
-                    Undo
-                </button>
+                <button onclick="undoDrawing()">Undo</button>
 
-                <button onclick="clearCanvas()">
-                    Clear
-                </button>
+                <button onclick="clearCanvas()">Clear</button>
 
             </div>
 
@@ -661,30 +668,37 @@ a:hover {
 
 </div>
 
-
 <div class="footer">
     I'm broke so I want comissions ok?
 </div>
 
-</div><!-- IMAGE VIEWER --><div class="image-viewer" id="imageViewer"><button class="viewer-close" onclick="closeViewer()" aria-label="Close">
-    &times;
-</button>
+</div>
 
-<img class="viewer-image" id="viewerImage" alt="Enlarged artwork">
+<!-- IMAGE VIEWER -->
 
-<div class="viewer-controls">
+<div class="image-viewer" id="imageViewer">
 
-    <button onclick="zoomImage(-0.25)">−</button>
+    <button class="viewer-close" onclick="closeViewer()" aria-label="Close">
+        &times;
+    </button>
 
-    <span id="zoomLevel">100%</span>
+    <img class="viewer-image" id="viewerImage" alt="Enlarged artwork">
 
-    <button onclick="zoomImage(0.25)">+</button>
+    <div class="viewer-controls">
 
-    <button onclick="resetZoom()">Reset</button>
+        <button onclick="zoomImage(-0.25)">−</button>
+
+        <span id="zoomLevel">100%</span>
+
+        <button onclick="zoomImage(0.25)">+</button>
+
+        <button onclick="resetZoom()">Reset</button>
+
+    </div>
 
 </div>
 
-</div><script>
+<script>
 
 // TAB SWITCHING
 
@@ -716,18 +730,12 @@ let drawing = false;
 let currentTool = "brush";
 let undoStack = [];
 
-
-// WHITE CANVAS
-
 function resetCanvas() {
     ctx.fillStyle = "#ffffff";
     ctx.fillRect(0, 0, canvas.width, canvas.height);
 }
 
 resetCanvas();
-
-
-// SAVE UNDO STATE
 
 function saveState() {
 
@@ -741,9 +749,6 @@ function saveState() {
 
 }
 
-
-// UNDO
-
 function undoDrawing() {
 
     if (undoStack.length === 0) return;
@@ -754,18 +759,12 @@ function undoDrawing() {
 
 }
 
-
-// CLEAR
-
 function clearCanvas() {
 
     saveState();
     resetCanvas();
 
 }
-
-
-// TOOL SELECTION
 
 function setTool(tool) {
 
@@ -779,9 +778,6 @@ function setTool(tool) {
 
 }
 
-
-// BRUSH SIZE
-
 const brushSize = document.getElementById("brushSize");
 
 brushSize.addEventListener("input", function() {
@@ -790,9 +786,6 @@ brushSize.addEventListener("input", function() {
     this.value + " px";
 
 });
-
-
-// GET CANVAS POSITION
 
 function getPosition(event) {
 
@@ -807,9 +800,6 @@ function getPosition(event) {
     };
 
 }
-
-
-// START DRAWING
 
 canvas.addEventListener("pointerdown", function(event) {
 
@@ -844,9 +834,6 @@ canvas.addEventListener("pointerdown", function(event) {
 
 });
 
-
-// DRAW
-
 canvas.addEventListener("pointermove", function(event) {
 
     if (!drawing) return;
@@ -860,9 +847,6 @@ canvas.addEventListener("pointermove", function(event) {
 
 });
 
-
-// STOP DRAWING
-
 function stopDrawing() {
 
     drawing = false;
@@ -873,9 +857,6 @@ function stopDrawing() {
 canvas.addEventListener("pointerup", stopDrawing);
 canvas.addEventListener("pointercancel", stopDrawing);
 canvas.addEventListener("lostpointercapture", stopDrawing);
-
-
-// DOWNLOAD DRAWING
 
 function downloadDrawing() {
 
@@ -904,9 +885,6 @@ let draggingImage = false;
 let dragStartX = 0;
 let dragStartY = 0;
 
-
-// OPEN IMAGE
-
 document.querySelectorAll(".gallery .art-card img").forEach(img => {
 
     img.addEventListener("click", function() {
@@ -924,9 +902,6 @@ document.querySelectorAll(".gallery .art-card img").forEach(img => {
 
 });
 
-
-// UPDATE IMAGE POSITION AND ZOOM
-
 function updateImageTransform() {
 
     viewerImage.style.transform =
@@ -937,9 +912,6 @@ function updateImageTransform() {
 
 }
 
-
-// ZOOM BUTTONS
-
 function zoomImage(amount) {
 
     imageZoom = Math.min(5, Math.max(0.5, imageZoom + amount));
@@ -947,9 +919,6 @@ function zoomImage(amount) {
     updateImageTransform();
 
 }
-
-
-// RESET ZOOM
 
 function resetZoom() {
 
@@ -961,9 +930,6 @@ function resetZoom() {
 
 }
 
-
-// CLOSE VIEWER
-
 function closeViewer() {
 
     imageViewer.classList.remove("active");
@@ -974,9 +940,6 @@ function closeViewer() {
 
 }
 
-
-// CLICK OUTSIDE IMAGE TO CLOSE
-
 imageViewer.addEventListener("click", function(event) {
 
     if (event.target === imageViewer) {
@@ -985,9 +948,6 @@ imageViewer.addEventListener("click", function(event) {
 
 });
 
-
-// ESCAPE KEY TO CLOSE
-
 document.addEventListener("keydown", function(event) {
 
     if (event.key === "Escape") {
@@ -995,9 +955,6 @@ document.addEventListener("keydown", function(event) {
     }
 
 });
-
-
-// DESKTOP SCROLL TO ZOOM
 
 imageViewer.addEventListener("wheel", function(event) {
 
@@ -1008,9 +965,6 @@ imageViewer.addEventListener("wheel", function(event) {
     zoomImage(event.deltaY < 0 ? 0.15 : -0.15);
 
 }, { passive: false });
-
-
-// DRAG IMAGE
 
 viewerImage.addEventListener("pointerdown", function(event) {
 
@@ -1063,7 +1017,6 @@ imageViewer.addEventListener("touchstart", function(event) {
 
 }, { passive: true });
 
-
 imageViewer.addEventListener("touchmove", function(event) {
 
     if (event.touches.length === 2) {
@@ -1093,7 +1046,6 @@ imageViewer.addEventListener("touchmove", function(event) {
 
 }, { passive: false });
 
-
 imageViewer.addEventListener("touchend", function(event) {
 
     if (event.touches.length < 2) {
@@ -1102,5 +1054,7 @@ imageViewer.addEventListener("touchend", function(event) {
 
 });
 
-</script></body>
+</script>
+
+</body>
 </html>
